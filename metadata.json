@@ -1,0 +1,8 @@
+{
+  "name": "آرادخت",
+  "description": "پیش‌نمایش فروشگاه اینترنتی آرادخت — فروش آنلاین محصولات آرایشی، بهداشتی و مراقبت از پوست و مو",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
